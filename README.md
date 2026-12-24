@@ -2,8 +2,8 @@
 
 Projet Flutter pour l'examen de développement mobile.
 
-- **Nom :** Sara
-- **Prénom :** Ben Ali
+- **Nom :** arsalen
+- **Prénom :** Boussaidi
 - **Groupe :** A
 
 ## Fonctionnalités
